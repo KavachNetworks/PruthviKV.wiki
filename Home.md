@@ -4,7 +4,7 @@ This repository consists of the UML diagrams shown below.It is based on Bank Acc
 
 1. **Class Diagram:** Main classes such as Customer and Bank are created first.Initially class create account is formed by fetching the user information. Then transactions such as Deposit,Withdraw,Check Balance,Remove account can be seen.In order to access a transaction, the customer has to go through Check Account class, where, the Account Number as well as Password are verified and then it logs us in.Error messages are sent if provided data are incorrect.
 
-2. **Activity Diagram:** Activity diagram consists the same topic as above with a downward flow.First, Create Account is done, and then the bank asks the reply from the customer on the basis on the type of transaction customer chooses.The user Account Number and password are verified.Branching can be seen in this phase.Everything done according to the flow.Balance is updated after every transaction as shown.
+2. **Activity Diagram:** Activity diagram consists the same topic as above with a downward flow i.e. Flow Diagram.First, Create Account is done, and then the bank asks the reply from the customer on the basis on the type of transaction customer chooses.The user Account Number and password are verified.Branching can be seen in this phase.Everything done according to the flow.Balance is updated after every transaction as shown.
 
 3. **Sequence Diagram:** The diagram can be seen having a sequence.The account is created and the Account Number and Password are checked.The transaction proceeds if the given data is true,otherwise it displays an error message.Other transactions are made as shown.
 
